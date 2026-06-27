@@ -100,18 +100,6 @@ Tubes_DPBO/
 
 ---
 
-## 👥 Tim Pengembang
-
-| Nama | GitHub |
-|------|--------|
-| Muhammad Febryan Akbar | [@Hawkeye7221RZ](https://github.com/Hawkeye7221RZ) |
-| Danish Raditya Rabbani | — |
-| Lucky Darmawan | — |
-| Lukman Hakim A | — |
-| Fauzan Nur Hafizh Y | — |
-
----
-
 ## 📄 Lisensi
 
 Project ini dibuat untuk keperluan akademik — Tugas Besar DPBO.
